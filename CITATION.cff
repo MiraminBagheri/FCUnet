@@ -11,6 +11,7 @@ authors:
   - family-names: Asadi
     given-names: Shahrokh
     affiliation: "Faculty of Engineering, College of Farabi, University of Tehran, Tehran, Iran"
+    email: shahrokh.asadi@ut.ac.ir
 repository-code: "https://github.com/MiraminBagheri/FCUnet"
 doi: "10.5281/zenodo.20714774"
 license: MIT

@@ -110,7 +110,7 @@ and the paper once published (see `CITATION.cff`). A BibTeX entry will be added 
 
 ## 👤 Authors
 - **Miramin Bagheri** (corresponding) — Faculty of Engineering, College of Farabi, University of Tehran — Miramin.bagheri@ut.ac.ir — ORCID [0009-0000-3205-7472](https://orcid.org/0009-0000-3205-7472)
-- **Shahrokh Asadi** — Faculty of Engineering, College of Farabi, University of Tehran
+- **Shahrokh Asadi** — Faculty of Engineering, College of Farabi, University of Tehran — shahrokh.asadi@ut.ac.ir
 
 ## 📄 License
 Code: **MIT** (see `LICENSE`). The eHealthLab dataset remains under its original terms.
