@@ -1,0 +1,14 @@
+# FCUNet — minimal environment to reproduce inference, metrics, and figures (CPU).
+# The trained weights are tf.keras-2.15 format: use TensorFlow 2.15.x (Keras 2).
+# TensorFlow >= 2.16 ships Keras 3 and will NOT load these weights.
+tensorflow==2.15.1
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.13.1
+scikit-image
+opencv-python-headless
+pillow
+h5py
+matplotlib
+openpyxl
+python-docx

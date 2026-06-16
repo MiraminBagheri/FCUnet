@@ -1,0 +1,32 @@
+{
+ "no-FC (Modified U-Net)": {
+  "run": "A3_My_Unet_Model_middle_conv_PReLU_Adam_bce_dice_loss_b4_w4_1738_256_augTrue",
+  "per_patient_volumetric_mean": 0.1733975812737762,
+  "per_patient": {
+   "TZDE": 0.16876122082541994,
+   "TZN": 0.17803394172213247
+  },
+  "per_slice_lesion_mean": 0.1088079884648323,
+  "micro": 0.17288521788639577
+ },
+ "FC (2 dense)": {
+  "run": "A4_My_Unet_Model_middle_conv_FC_PReLU_Adam_bce_dice_loss_b4_w4_1730_256_augTrue",
+  "per_patient_volumetric_mean": 0.5971991869544024,
+  "per_patient": {
+   "TZDE": 0.6398170499293103,
+   "TZN": 0.5545813239794946
+  },
+  "per_slice_lesion_mean": 0.5159035921096802,
+  "micro": 0.608541783961547
+ },
+ "FC2 (4 dense)": {
+  "run": "A9_My_Unet_Model_middle_conv_FC2_PReLU_Adam_bce_dice_loss_b4_w4_1730_256_augT",
+  "per_patient_volumetric_mean": 0.6541841339356678,
+  "per_patient": {
+   "TZDE": 0.6656883671282475,
+   "TZN": 0.6426799007430879
+  },
+  "per_slice_lesion_mean": 0.5467185378074646,
+  "micro": 0.6566655854681668
+ }
+}
