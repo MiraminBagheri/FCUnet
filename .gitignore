@@ -1,4 +1,4 @@
-# --- Large artifacts: NOT tracked in git (use a GitLab Release or Zenodo instead) ---
+# --- Large artifacts: NOT tracked in git (use a GitHub Release or Zenodo instead) ---
 *.h5
 *.hdf5
 *.ckpt

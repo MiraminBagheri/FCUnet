@@ -93,7 +93,7 @@ python make_fig1_beautiful.py            # architecture diagram
 - The model is **single‑channel FLAIR, 256×256**, TensorFlow/Keras **2.15** (weights are tf.keras‑2.15 format;
   TF ≥ 2.16 / Keras 3 will not load them).
 - The scripts expect the **eHealthLab dataset** and the **trained weights** locally. The dataset is available
-  from its original providers (see below); the trained weights (`The_Weights.h5`, ~564 MB) are **not** in this
+  from its original providers (see below); the trained weights (`FCUNet_FC2_A9_epoch172.h5`, ~564 MB) are **not** in this
   repo — download them from **Zenodo (https://doi.org/10.5281/zenodo.20714774)** and point the scripts at them.
 - Some scripts contain absolute local paths from the development machine; adjust the dataset/weights paths near
   the top of each script to your environment.
