@@ -94,22 +94,22 @@ python make_fig1_beautiful.py            # architecture diagram
   TF ≥ 2.16 / Keras 3 will not load them).
 - The scripts expect the **eHealthLab dataset** and the **trained weights** locally. The dataset is available
   from its original providers (see below); the trained weights (`The_Weights.h5`, ~564 MB) are **not** in this
-  repo — download them from the project's **GitHub Release / Zenodo** (link to be added) and point the scripts at them.
+  repo — download them from **Zenodo (https://doi.org/10.5281/zenodo.20714774)** and point the scripts at them.
 - Some scripts contain absolute local paths from the development machine; adjust the dataset/weights paths near
   the top of each script to your environment.
 
 ## 📦 Trained weights & data
-- **Weights:** `FCUNet_FC2_A9_epoch172.h5` (~564 MB) — attach to a **GitHub Release** or upload to **Zenodo**
-  for a citable DOI; link it here. (Too large for the git repo itself.)
+- **Weights:** `FCUNet_FC2_A9_epoch172.h5` (~564 MB) — archived at **Zenodo: https://doi.org/10.5281/zenodo.20714774**
+  (too large for the git repo itself).
 - **Data:** eHealthLab MS MRI database, University of Cyprus — obtain from the original providers
   (http://www.medinfo.cs.ucy.ac.cy/) and cite **Loizou et al., *IEEE TITB* 15(1):119–129 (2011)**.
 
 ## 📜 Citation
-If you use this code, please cite the repository (see `CITATION.cff`) and the paper once published. A BibTeX
-entry will be added here on publication.
+If you use this code or the trained model, please cite the **Zenodo archive (https://doi.org/10.5281/zenodo.20714774)**
+and the paper once published (see `CITATION.cff`). A BibTeX entry will be added here on publication.
 
 ## 👤 Authors
-- **Miramin Bagheri** (corresponding) — Faculty of Engineering, College of Farabi, University of Tehran — Miramin.bagheri@ut.ac.ir
+- **Miramin Bagheri** (corresponding) — Faculty of Engineering, College of Farabi, University of Tehran — Miramin.bagheri@ut.ac.ir — ORCID [0009-0000-3205-7472](https://orcid.org/0009-0000-3205-7472)
 - **Shahrokh Asadi** — Faculty of Engineering, College of Farabi, University of Tehran
 
 ## 📄 License

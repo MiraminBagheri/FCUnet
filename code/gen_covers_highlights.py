@@ -61,6 +61,9 @@ def cover(journal):
                     "anonymized, publicly available data, no additional ethical approval was required. The "
                     "authors declare no competing interests, and this research received no specific grant "
                     "from any funding agency.")
+    d.add_paragraph("In the interest of reproducibility, our training and evaluation code is openly available "
+                    "at https://github.com/MiraminBagheri/FCUnet (release v1.0), and the trained model and derived "
+                    "data are archived at Zenodo (https://doi.org/10.5281/zenodo.20714774).")
     d.add_paragraph("Thank you for considering our work. We look forward to your response.")
     d.add_paragraph("")
     d.add_paragraph("Sincerely,")

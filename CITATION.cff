@@ -7,10 +7,12 @@ authors:
     given-names: Miramin
     affiliation: "Faculty of Engineering, College of Farabi, University of Tehran, Tehran, Iran"
     email: Miramin.bagheri@ut.ac.ir
+    orcid: "https://orcid.org/0009-0000-3205-7472"
   - family-names: Asadi
     given-names: Shahrokh
     affiliation: "Faculty of Engineering, College of Farabi, University of Tehran, Tehran, Iran"
-# repository-code: "https://github.com/<your-username>/fcunet"   # <-- fill after you create the repo
+repository-code: "https://github.com/MiraminBagheri/FCUnet"
+doi: "10.5281/zenodo.20714774"
 license: MIT
 keywords:
   - multiple sclerosis
